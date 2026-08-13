@@ -1,0 +1,1 @@
+# tomikazu notes
