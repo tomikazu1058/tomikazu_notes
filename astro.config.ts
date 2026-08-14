@@ -19,8 +19,11 @@ import {
 import { transformerFileName } from "./src/utils/transformers/fileName";
 import config from "./astro-paper.config";
 
+import cloudflare from "@astrojs/cloudflare";
+
 export default defineConfig({
   site: config.site.url,
+
   integrations: [
     mdx(),
     sitemap({
@@ -28,6 +31,7 @@ export default defineConfig({
         config.features?.showArchives !== false || !page.endsWith("/archives/"),
     }),
   ],
+
   i18n: {
     locales: ["en", "ja"],
     defaultLocale: "ja",
@@ -35,6 +39,7 @@ export default defineConfig({
       prefixDefaultLocale: false,
     },
   },
+
   markdown: {
     processor: unified({
       remarkPlugins: [
@@ -55,13 +60,15 @@ export default defineConfig({
       ],
     },
   },
+
   vite: {
     plugins: [tailwindcss()],
   },
+
   fonts: [
     {
       name: "Noto Sans JP",
-      cssVariable: "--font-google-sans-code",
+      cssVariable: "--font-noto-sans-jp",
       provider: fontProviders.google(),
       fallbacks: ["sans-serif"],
       weights: [400, 700],
@@ -69,6 +76,7 @@ export default defineConfig({
       formats: ["woff", "ttf"],
     },
   ],
+
   env: {
     schema: {
       PUBLIC_GOOGLE_SITE_VERIFICATION: envField.string({
@@ -78,7 +86,12 @@ export default defineConfig({
       }),
     },
   },
+
   experimental: {
     svgOptimizer: svgoOptimizer(),
   },
+
+  adapter: cloudflare({
+    prerenderEnvironment: "node",
+  }),
 });
