@@ -10,13 +10,13 @@ description: "A bit about me and this blog."
 ## Me
 
 - プログラマ
-    - 最近はあまり開発できてない
+  - 最近はあまり開発できてない
 - Language
-    - React/TypeScript
-    - Python
-    - C++
+  - React/TypeScript
+  - Python
+  - C++
 - Studying...
-    - プロダクトデザイン
+  - プロダクトデザイン
 
 ## Links
 
@@ -27,8 +27,8 @@ description: "A bit about me and this blog."
 ## Notes
 
 - 記事の内容は不正確な場合があります
-    - 正誤の判断は自己責任でお願いします
-    - 誤りなどはご連絡いただけると助かります
+  - 正誤の判断は自己責任でお願いします
+  - 誤りなどはご連絡いただけると助かります
 
 - 本サイトではGoogleAnalyticsを利用しています
-    - 詳しくは[プライバシーポリシー](privacy.md)を確認してください
+  - 詳しくは[プライバシーポリシー](privacy.md)を確認してください
